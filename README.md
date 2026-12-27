@@ -1,3 +1,5 @@
+**Credit:** I built Basher in 2024 by following [this events app tutorial](https://youtu.be/zgGhzuBZOQg) by Adrian Hajdin of JavaScript Mastery. Most of the code comes from it. The original is at [adrianhajdin/event_platform](https://github.com/adrianhajdin/event_platform).
+
 ### Steps to run this app
 
 Simplest way to test this app is to go to the deployed version : [https://basher-sigma.vercel.app/]
